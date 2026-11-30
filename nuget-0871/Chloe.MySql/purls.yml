@@ -141,6 +141,7 @@
 - pkg:nuget/Chloe.MySql@5.51.0
 - pkg:nuget/Chloe.MySql@5.52.0
 - pkg:nuget/Chloe.MySql@5.53.0
+- pkg:nuget/Chloe.MySql@5.58.0
 - pkg:nuget/Chloe.MySql@5.6.0
 - pkg:nuget/Chloe.MySql@5.7.0
 - pkg:nuget/Chloe.MySql@5.8.0
