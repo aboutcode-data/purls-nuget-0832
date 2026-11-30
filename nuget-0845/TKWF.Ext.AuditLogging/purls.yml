@@ -6,6 +6,8 @@
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.1-preview.0.73
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.1-preview.0.9
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.1-preview.0.98
+- pkg:nuget/TKWF.Ext.AuditLogging@0.5.2-preview.0.144
+- pkg:nuget/TKWF.Ext.AuditLogging@0.5.2-preview.0.174
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.2-preview.0.18
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.2-preview.0.19
 - pkg:nuget/TKWF.Ext.AuditLogging@0.5.2-preview.0.65
