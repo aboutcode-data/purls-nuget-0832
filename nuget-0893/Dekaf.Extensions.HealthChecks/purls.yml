@@ -6,5 +6,6 @@
 - pkg:nuget/Dekaf.Extensions.HealthChecks@1.23.2
 - pkg:nuget/Dekaf.Extensions.HealthChecks@1.24.0
 - pkg:nuget/Dekaf.Extensions.HealthChecks@1.27.0
+- pkg:nuget/Dekaf.Extensions.HealthChecks@1.30.0
 - pkg:nuget/Dekaf.Extensions.HealthChecks@1.4.0
 - pkg:nuget/Dekaf.Extensions.HealthChecks@1.9.1
