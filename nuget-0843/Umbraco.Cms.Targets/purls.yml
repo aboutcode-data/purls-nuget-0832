@@ -162,4 +162,5 @@
 - pkg:nuget/Umbraco.Cms.Targets@17.5.0
 - pkg:nuget/Umbraco.Cms.Targets@17.8.0
 - pkg:nuget/Umbraco.Cms.Targets@18.3.0
+- pkg:nuget/Umbraco.Cms.Targets@18.4.0-rc2
 - pkg:nuget/Umbraco.Cms.Targets@19.0.0-beta1
