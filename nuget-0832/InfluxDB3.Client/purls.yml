@@ -135,6 +135,7 @@
 - pkg:nuget/InfluxDB3.Client@1.11.0-dev.7417
 - pkg:nuget/InfluxDB3.Client@1.11.0-dev.7425
 - pkg:nuget/InfluxDB3.Client@1.11.0-dev.7433
+- pkg:nuget/InfluxDB3.Client@1.11.0-dev.8282
 - pkg:nuget/InfluxDB3.Client@1.2.0
 - pkg:nuget/InfluxDB3.Client@1.2.0-dev.1512
 - pkg:nuget/InfluxDB3.Client@1.3.0
