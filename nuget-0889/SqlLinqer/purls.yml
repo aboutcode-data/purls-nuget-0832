@@ -13,3 +13,7 @@
 - pkg:nuget/SqlLinqer@1.5.1
 - pkg:nuget/SqlLinqer@1.5.3
 - pkg:nuget/SqlLinqer@2.1.0
+- pkg:nuget/SqlLinqer@2.2.0-rc.1
+- pkg:nuget/SqlLinqer@2.4.0-rc.1
+- pkg:nuget/SqlLinqer@2.4.0-rc.2
+- pkg:nuget/SqlLinqer@4.0.0-rc.2
