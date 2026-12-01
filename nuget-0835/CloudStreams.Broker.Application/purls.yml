@@ -1,3 +1,4 @@
+- pkg:nuget/CloudStreams.Broker.Application@0.101.0
 - pkg:nuget/CloudStreams.Broker.Application@0.15.0
 - pkg:nuget/CloudStreams.Broker.Application@0.16.0
 - pkg:nuget/CloudStreams.Broker.Application@0.17.0
@@ -35,3 +36,4 @@
 - pkg:nuget/CloudStreams.Broker.Application@0.87.0
 - pkg:nuget/CloudStreams.Broker.Application@0.92.0
 - pkg:nuget/CloudStreams.Broker.Application@0.95.0
+- pkg:nuget/CloudStreams.Broker.Application@0.98.0
