@@ -1,4 +1,5 @@
 - pkg:nuget/Aguacongas.TheIdServer.BlazorApp.Pages.RelyingParty@10.0.0
+- pkg:nuget/Aguacongas.TheIdServer.BlazorApp.Pages.RelyingParty@11.1.1
 - pkg:nuget/Aguacongas.TheIdServer.BlazorApp.Pages.RelyingParty@3.0.0
 - pkg:nuget/Aguacongas.TheIdServer.BlazorApp.Pages.RelyingParty@3.0.0-preview1-0100
 - pkg:nuget/Aguacongas.TheIdServer.BlazorApp.Pages.RelyingParty@3.0.0-preview1-0101
