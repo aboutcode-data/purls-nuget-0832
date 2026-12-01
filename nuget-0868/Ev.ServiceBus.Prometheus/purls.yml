@@ -6,3 +6,4 @@
 - pkg:nuget/Ev.ServiceBus.Prometheus@5.7.4
 - pkg:nuget/Ev.ServiceBus.Prometheus@5.7.5
 - pkg:nuget/Ev.ServiceBus.Prometheus@5.7.5-preview2
+- pkg:nuget/Ev.ServiceBus.Prometheus@5.8.2
