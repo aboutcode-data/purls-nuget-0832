@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@11.0.1344
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@11.0.1350
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@11.0.1351
+- pkg:nuget/Soenneker.Stripe.PaymentIntents@11.0.1360
+- pkg:nuget/Soenneker.Stripe.PaymentIntents@11.0.1361
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@2.1.1
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@2.1.10
 - pkg:nuget/Soenneker.Stripe.PaymentIntents@2.1.11
