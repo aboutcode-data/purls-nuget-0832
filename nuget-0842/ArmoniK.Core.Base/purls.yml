@@ -4311,6 +4311,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgsharpvoltaz4d0sb.19.sha.55c274c0
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgsharpvoltaz4d0sb.22.sha.7fb7b69b
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgstoiccurieyzm1wa.15.sha.93984d56
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-renovategithubactions.26.sha.9d18f7c2
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovategithubactions.9.sha.71ed5a19
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovatenugetarmonikapi.9.sha.82ec7d9f
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovatenugetarmonikutils.21.sha.dff749ff
