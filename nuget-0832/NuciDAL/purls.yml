@@ -16,3 +16,5 @@
 - pkg:nuget/NuciDAL@2.3.3
 - pkg:nuget/NuciDAL@2.4.0
 - pkg:nuget/NuciDAL@2.4.1
+- pkg:nuget/NuciDAL@4.1.0
+- pkg:nuget/NuciDAL@4.1.1
