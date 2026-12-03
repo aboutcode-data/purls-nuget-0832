@@ -1,1 +1,3 @@
+- pkg:nuget/Scrubkit.Tool@1.12.0
 - pkg:nuget/Scrubkit.Tool@1.5.0
+- pkg:nuget/Scrubkit.Tool@2.1.0

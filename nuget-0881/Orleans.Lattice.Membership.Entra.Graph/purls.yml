@@ -1,0 +1,3 @@
+- pkg:nuget/Orleans.Lattice.Membership.Entra.Graph@10.0.0
+- pkg:nuget/Orleans.Lattice.Membership.Entra.Graph@10.2.0
+- pkg:nuget/Orleans.Lattice.Membership.Entra.Graph@9.9.0
