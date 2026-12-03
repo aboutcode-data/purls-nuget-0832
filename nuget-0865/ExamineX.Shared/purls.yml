@@ -1,5 +1,6 @@
 - pkg:nuget/ExamineX.Shared@10.0.2
 - pkg:nuget/ExamineX.Shared@10.0.3
+- pkg:nuget/ExamineX.Shared@11.0.0-rc.2
 - pkg:nuget/ExamineX.Shared@3.0.0
 - pkg:nuget/ExamineX.Shared@3.0.0-RC.1
 - pkg:nuget/ExamineX.Shared@3.0.0-beta.61
