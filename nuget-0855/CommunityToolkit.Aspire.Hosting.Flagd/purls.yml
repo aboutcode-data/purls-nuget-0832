@@ -12,4 +12,5 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Flagd@17.0.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Flagd@17.0.0-beta.1052
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Flagd@17.0.0-beta.1075
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Flagd@17.0.1-beta.1093
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Flagd@9.9.0-beta.427
