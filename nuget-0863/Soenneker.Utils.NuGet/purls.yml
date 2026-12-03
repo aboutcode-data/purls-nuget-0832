@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Utils.NuGet@11.0.3027
 - pkg:nuget/Soenneker.Utils.NuGet@11.0.3029
 - pkg:nuget/Soenneker.Utils.NuGet@11.0.3030
+- pkg:nuget/Soenneker.Utils.NuGet@11.0.3039
+- pkg:nuget/Soenneker.Utils.NuGet@11.0.3040
+- pkg:nuget/Soenneker.Utils.NuGet@11.0.3046
 - pkg:nuget/Soenneker.Utils.NuGet@2.1.1
 - pkg:nuget/Soenneker.Utils.NuGet@2.1.10
 - pkg:nuget/Soenneker.Utils.NuGet@2.1.100
