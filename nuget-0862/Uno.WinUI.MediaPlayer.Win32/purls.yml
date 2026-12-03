@@ -81,4 +81,6 @@
 - pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.653
 - pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.673
 - pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.677
+- pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.681
+- pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.687
 - pkg:nuget/Uno.WinUI.MediaPlayer.Win32@7.1.0-dev.77
