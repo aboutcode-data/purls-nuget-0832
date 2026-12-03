@@ -1,4 +1,5 @@
 - pkg:nuget/LINGYUN.Abp.UI.Navigation@10.4.0
+- pkg:nuget/LINGYUN.Abp.UI.Navigation@10.7.0
 - pkg:nuget/LINGYUN.Abp.UI.Navigation@5.0.0
 - pkg:nuget/LINGYUN.Abp.UI.Navigation@5.1.1
 - pkg:nuget/LINGYUN.Abp.UI.Navigation@5.1.3
