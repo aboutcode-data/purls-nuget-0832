@@ -1,3 +1,5 @@
+- pkg:nuget/Soenneker.Quark.Enums.TextWraps@11.0.100
+- pkg:nuget/Soenneker.Quark.Enums.TextWraps@11.0.98
 - pkg:nuget/Soenneker.Quark.Enums.TextWraps@3.0.1
 - pkg:nuget/Soenneker.Quark.Enums.TextWraps@3.0.3
 - pkg:nuget/Soenneker.Quark.Enums.TextWraps@3.0.4
