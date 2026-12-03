@@ -2,6 +2,11 @@
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.462
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.471
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.472
+- pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.485
+- pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.486
+- pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.503
+- pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.508
+- pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@11.0.516
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@3.0.1
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@3.0.10
 - pkg:nuget/Soenneker.Blazor.Auth.EntraRolesPrincipalFactory@3.0.11
