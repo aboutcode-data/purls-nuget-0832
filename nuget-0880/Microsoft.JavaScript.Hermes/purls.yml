@@ -79,6 +79,7 @@
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.0.0-2610.29003-3b2efbd6
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.0.0-2611.10001-15d38246
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.0.0-2611.9003-c9db6c52
+- pkg:nuget/Microsoft.JavaScript.Hermes@0.0.0-2612.2001-13103a35
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.1.13
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.1.14
 - pkg:nuget/Microsoft.JavaScript.Hermes@0.1.15
