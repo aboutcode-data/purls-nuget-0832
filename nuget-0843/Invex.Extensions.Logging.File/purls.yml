@@ -7,3 +7,7 @@
 - pkg:nuget/Invex.Extensions.Logging.File@0.3.0-rc.4
 - pkg:nuget/Invex.Extensions.Logging.File@0.4.0-rc.8
 - pkg:nuget/Invex.Extensions.Logging.File@0.6.0-rc.7
+- pkg:nuget/Invex.Extensions.Logging.File@1.1.0
+- pkg:nuget/Invex.Extensions.Logging.File@1.2.0
+- pkg:nuget/Invex.Extensions.Logging.File@1.2.0-rc.11
+- pkg:nuget/Invex.Extensions.Logging.File@1.2.0-rc.2
