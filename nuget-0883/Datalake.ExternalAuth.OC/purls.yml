@@ -5,6 +5,9 @@
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.130
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.132
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.133
+- pkg:nuget/Datalake.ExternalAuth.OC@1.0.140-beta
+- pkg:nuget/Datalake.ExternalAuth.OC@1.0.140-beta2
+- pkg:nuget/Datalake.ExternalAuth.OC@1.0.140-beta4
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.76
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.77
 - pkg:nuget/Datalake.ExternalAuth.OC@1.0.78
