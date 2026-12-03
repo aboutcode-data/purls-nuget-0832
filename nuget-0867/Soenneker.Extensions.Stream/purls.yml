@@ -40,6 +40,7 @@
 - pkg:nuget/Soenneker.Extensions.Stream@11.0.179
 - pkg:nuget/Soenneker.Extensions.Stream@11.0.180
 - pkg:nuget/Soenneker.Extensions.Stream@11.0.182
+- pkg:nuget/Soenneker.Extensions.Stream@11.0.190
 - pkg:nuget/Soenneker.Extensions.Stream@2.0.1
 - pkg:nuget/Soenneker.Extensions.Stream@2.0.2
 - pkg:nuget/Soenneker.Extensions.Stream@2.0.40
