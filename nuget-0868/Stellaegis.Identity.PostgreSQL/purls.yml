@@ -1,0 +1,3 @@
+- pkg:nuget/Stellaegis.Identity.PostgreSQL@6.0.0
+- pkg:nuget/Stellaegis.Identity.PostgreSQL@9.0.0
+- pkg:nuget/Stellaegis.Identity.PostgreSQL@9.0.1
