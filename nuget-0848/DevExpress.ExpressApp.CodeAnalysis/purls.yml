@@ -1,5 +1,6 @@
 - pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.1.12
 - pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.1.15
+- pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.1.16
 - pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.1.7
 - pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.2.10
 - pkg:nuget/DevExpress.ExpressApp.CodeAnalysis@25.2.6
