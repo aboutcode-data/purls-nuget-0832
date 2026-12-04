@@ -44,3 +44,6 @@
 - pkg:nuget/ORM.DataAccess.SqlServer@26.4.33
 - pkg:nuget/ORM.DataAccess.SqlServer@26.4.34
 - pkg:nuget/ORM.DataAccess.SqlServer@27.0.0
+- pkg:nuget/ORM.DataAccess.SqlServer@27.0.5
+- pkg:nuget/ORM.DataAccess.SqlServer@27.0.6
+- pkg:nuget/ORM.DataAccess.SqlServer@27.0.7
