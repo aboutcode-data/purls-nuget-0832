@@ -5,3 +5,5 @@
 - pkg:nuget/Hsm.DataLinkMonitoringService.Client@1.5.0
 - pkg:nuget/Hsm.DataLinkMonitoringService.Client@1.7.0
 - pkg:nuget/Hsm.DataLinkMonitoringService.Client@1.8.0
+- pkg:nuget/Hsm.DataLinkMonitoringService.Client@2.0.0
+- pkg:nuget/Hsm.DataLinkMonitoringService.Client@3.0.0
