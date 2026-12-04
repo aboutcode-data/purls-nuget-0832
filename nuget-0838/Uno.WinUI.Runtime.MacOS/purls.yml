@@ -86,4 +86,6 @@
 - pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.700
 - pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.736
 - pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.75
+- pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.759
+- pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.760
 - pkg:nuget/Uno.WinUI.Runtime.MacOS@7.1.0-dev.77
