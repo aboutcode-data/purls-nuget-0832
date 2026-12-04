@@ -15,6 +15,8 @@
 - pkg:nuget/Soenneker.Instantly.ClientUtil@11.0.787
 - pkg:nuget/Soenneker.Instantly.ClientUtil@11.0.788
 - pkg:nuget/Soenneker.Instantly.ClientUtil@11.0.792
+- pkg:nuget/Soenneker.Instantly.ClientUtil@11.0.804
+- pkg:nuget/Soenneker.Instantly.ClientUtil@11.0.806
 - pkg:nuget/Soenneker.Instantly.ClientUtil@3.0.1
 - pkg:nuget/Soenneker.Instantly.ClientUtil@3.0.10
 - pkg:nuget/Soenneker.Instantly.ClientUtil@3.0.101
