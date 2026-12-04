@@ -61,6 +61,7 @@
 - pkg:nuget/Cisco.Api@3.0.212
 - pkg:nuget/Cisco.Api@3.0.216
 - pkg:nuget/Cisco.Api@3.0.22
+- pkg:nuget/Cisco.Api@3.0.234
 - pkg:nuget/Cisco.Api@3.0.24
 - pkg:nuget/Cisco.Api@3.0.29
 - pkg:nuget/Cisco.Api@3.0.3
