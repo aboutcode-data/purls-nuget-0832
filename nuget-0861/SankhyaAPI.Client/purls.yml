@@ -39,3 +39,4 @@
 - pkg:nuget/SankhyaAPI.Client@4.3.0
 - pkg:nuget/SankhyaAPI.Client@5.0.0
 - pkg:nuget/SankhyaAPI.Client@5.1.0
+- pkg:nuget/SankhyaAPI.Client@6.2.1
