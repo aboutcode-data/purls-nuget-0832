@@ -2,5 +2,6 @@
 - pkg:nuget/SkiaUi.Maui@1.0.0-Prerelease13
 - pkg:nuget/SkiaUi.Maui@1.10.0
 - pkg:nuget/SkiaUi.Maui@1.10.1
+- pkg:nuget/SkiaUi.Maui@1.19.1
 - pkg:nuget/SkiaUi.Maui@1.2.0
 - pkg:nuget/SkiaUi.Maui@1.8.0
