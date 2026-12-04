@@ -1282,6 +1282,7 @@
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.23.3004-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.23.3005-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.23.3019-main
+- pkg:nuget/FunFair.BuildCheck.Helpers@474.2.23.3027-github-actions
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2034-main
