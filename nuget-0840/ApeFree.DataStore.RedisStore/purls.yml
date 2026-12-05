@@ -6,3 +6,4 @@
 - pkg:nuget/ApeFree.DataStore.RedisStore@1.0.4-Alpha0809
 - pkg:nuget/ApeFree.DataStore.RedisStore@1.0.5
 - pkg:nuget/ApeFree.DataStore.RedisStore@1.0.6
+- pkg:nuget/ApeFree.DataStore.RedisStore@3.0.0
