@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Composio.HttpClients@11.0.182
 - pkg:nuget/Soenneker.Composio.HttpClients@11.0.183
 - pkg:nuget/Soenneker.Composio.HttpClients@11.0.184
+- pkg:nuget/Soenneker.Composio.HttpClients@11.0.187
+- pkg:nuget/Soenneker.Composio.HttpClients@11.0.192
+- pkg:nuget/Soenneker.Composio.HttpClients@11.0.197
 - pkg:nuget/Soenneker.Composio.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Composio.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Composio.HttpClients@4.0.114
