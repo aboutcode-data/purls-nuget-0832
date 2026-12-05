@@ -1,6 +1,9 @@
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.1.0-alpha.1
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.1.0-alpha.2
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.1.0-alpha.3
+- pkg:nuget/Compze.Serialization.Newtonsoft@0.10.11-alpha
+- pkg:nuget/Compze.Serialization.Newtonsoft@0.10.12-alpha
+- pkg:nuget/Compze.Serialization.Newtonsoft@0.10.14-alpha
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.2.0-alpha.1
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.6.4-alpha
 - pkg:nuget/Compze.Serialization.Newtonsoft@0.8.0-alpha

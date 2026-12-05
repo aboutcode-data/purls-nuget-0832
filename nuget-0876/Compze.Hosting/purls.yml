@@ -1,3 +1,6 @@
 - pkg:nuget/Compze.Hosting@0.1.0-alpha
+- pkg:nuget/Compze.Hosting@0.10.3-alpha
+- pkg:nuget/Compze.Hosting@0.10.4-alpha
+- pkg:nuget/Compze.Hosting@0.10.6-alpha
 - pkg:nuget/Compze.Hosting@0.5.2-alpha
 - pkg:nuget/Compze.Hosting@0.6.1-alpha
