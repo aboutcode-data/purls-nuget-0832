@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.OpenHands.HttpClients@11.0.165
 - pkg:nuget/Soenneker.OpenHands.HttpClients@11.0.166
 - pkg:nuget/Soenneker.OpenHands.HttpClients@11.0.168
+- pkg:nuget/Soenneker.OpenHands.HttpClients@11.0.175
+- pkg:nuget/Soenneker.OpenHands.HttpClients@11.0.183
 - pkg:nuget/Soenneker.OpenHands.HttpClients@4.0.10
 - pkg:nuget/Soenneker.OpenHands.HttpClients@4.0.100
 - pkg:nuget/Soenneker.OpenHands.HttpClients@4.0.111
