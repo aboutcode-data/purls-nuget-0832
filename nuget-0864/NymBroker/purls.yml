@@ -3,4 +3,7 @@
 - pkg:nuget/NymBroker@0.12.1
 - pkg:nuget/NymBroker@0.20.0
 - pkg:nuget/NymBroker@0.22.2
+- pkg:nuget/NymBroker@0.24.0
+- pkg:nuget/NymBroker@0.26.0
+- pkg:nuget/NymBroker@0.27.0
 - pkg:nuget/NymBroker@0.9.4
