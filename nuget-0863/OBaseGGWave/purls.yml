@@ -4,6 +4,11 @@
 - pkg:nuget/OBaseGGWave@26.10.31
 - pkg:nuget/OBaseGGWave@26.10.35
 - pkg:nuget/OBaseGGWave@26.11.1
+- pkg:nuget/OBaseGGWave@26.11.16
+- pkg:nuget/OBaseGGWave@26.11.19
+- pkg:nuget/OBaseGGWave@26.11.20
+- pkg:nuget/OBaseGGWave@26.11.30
+- pkg:nuget/OBaseGGWave@26.12.1
 - pkg:nuget/OBaseGGWave@26.6.33
 - pkg:nuget/OBaseGGWave@26.6.34
 - pkg:nuget/OBaseGGWave@26.8.17
