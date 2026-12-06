@@ -92,6 +92,12 @@
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1016-main
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1017-main
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1030-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1050-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1052-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1053-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1054-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1058-main
+- pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.1059-main
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.291-main
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.292-main
 - pkg:nuget/Credfeto.DotNet.Code.Analysis.Overrides@1.0.5.295-main
