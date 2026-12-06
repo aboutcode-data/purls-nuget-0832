@@ -1,1 +1,13 @@
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.10.13.271
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.10.15.275
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.10.21.279
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.10.21.280
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.10.9.270
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.11.10.295
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.11.12.298
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.11.17.301
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.11.6.294
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.12.2.303
 - pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.5.5.97-prerelease
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.8.3.204-prerelease
+- pkg:nuget/Microsoft.Agents.ObjectModel.NodeGenerators@2026.8.6.208-prerelease

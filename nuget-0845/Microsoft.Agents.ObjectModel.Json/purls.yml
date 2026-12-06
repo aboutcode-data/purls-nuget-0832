@@ -7,6 +7,7 @@
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.11.12.298
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.11.17.301
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.11.6.294
+- pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.12.2.303
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.3.27.28-prerelease
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.3.27.30-prerelease
 - pkg:nuget/Microsoft.Agents.ObjectModel.Json@2026.3.30.33-prerelease
