@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Groq.OpenApiClient@11.0.69
 - pkg:nuget/Soenneker.Groq.OpenApiClient@11.0.72
 - pkg:nuget/Soenneker.Groq.OpenApiClient@11.0.76
+- pkg:nuget/Soenneker.Groq.OpenApiClient@11.0.82
 - pkg:nuget/Soenneker.Groq.OpenApiClient@4.0.11
 - pkg:nuget/Soenneker.Groq.OpenApiClient@4.0.15
 - pkg:nuget/Soenneker.Groq.OpenApiClient@4.0.16
