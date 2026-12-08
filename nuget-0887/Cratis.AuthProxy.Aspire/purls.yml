@@ -23,4 +23,5 @@
 - pkg:nuget/Cratis.AuthProxy.Aspire@2.62.1
 - pkg:nuget/Cratis.AuthProxy.Aspire@2.67.0
 - pkg:nuget/Cratis.AuthProxy.Aspire@2.7.0
+- pkg:nuget/Cratis.AuthProxy.Aspire@2.73.0
 - pkg:nuget/Cratis.AuthProxy.Aspire@2.8.0
