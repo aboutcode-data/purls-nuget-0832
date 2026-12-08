@@ -1447,6 +1447,7 @@
 - pkg:nuget/Pulumi@3.121.1-alpha.76b7c6c
 - pkg:nuget/Pulumi@3.121.1-alpha.b97d269
 - pkg:nuget/Pulumi@3.121.1-alpha.c2f9d9d
+- pkg:nuget/Pulumi@3.121.2-alpha.07350e2
 - pkg:nuget/Pulumi@3.13.0
 - pkg:nuget/Pulumi@3.13.0-alpha.1631230609%2B913173a6
 - pkg:nuget/Pulumi@3.13.0-alpha.1631309148%2B151fdff9
