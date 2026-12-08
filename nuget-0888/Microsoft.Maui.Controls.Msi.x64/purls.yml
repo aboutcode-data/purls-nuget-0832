@@ -13,6 +13,7 @@
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@11.0.0-preview.5.26304.4
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@11.0.0-rc.2.26505.5
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@11.0.10
+- pkg:nuget/Microsoft.Maui.Controls.Msi.x64@11.0.20
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@8.0.0-preview.1.7762
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@8.0.0-preview.2.7871
 - pkg:nuget/Microsoft.Maui.Controls.Msi.x64@8.0.0-preview.3.8149
