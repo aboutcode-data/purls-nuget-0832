@@ -506,6 +506,7 @@
 - pkg:nuget/JetBrains.Platform.Core.Ide@263.0.20261104.131144-rc01
 - pkg:nuget/JetBrains.Platform.Core.Ide@263.0.20261118.32606
 - pkg:nuget/JetBrains.Platform.Core.Ide@263.0.20261122.191247
+- pkg:nuget/JetBrains.Platform.Core.Ide@263.0.20261205.122819
 - pkg:nuget/JetBrains.Platform.Core.Ide@6.0.20141127.180119-eap9
 - pkg:nuget/JetBrains.Platform.Core.Ide@6.0.20141201.160117-eap10
 - pkg:nuget/JetBrains.Platform.Core.Ide@6.0.20141204.190160
