@@ -37,6 +37,7 @@
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.125.0-rc%2Baef8ddb
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.126.7-rc%2B44855a7
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.127.0-alpha.1796371704%2Bf5bfd7e
+- pkg:nuget/Altinn.ApiClients.Dialogporten@1.128.0-rc%2Bd66f7df
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.54.0-rc
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.54.0-rc.2458d6a
 - pkg:nuget/Altinn.ApiClients.Dialogporten@1.55.0
