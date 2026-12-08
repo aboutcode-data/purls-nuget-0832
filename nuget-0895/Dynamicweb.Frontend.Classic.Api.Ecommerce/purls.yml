@@ -202,6 +202,7 @@
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.28.16
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.28.8
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.29.0-PreRelease
+- pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.29.16
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.29.8
 - pkg:nuget/Dynamicweb.Frontend.Classic.Api.Ecommerce@10.3.0
