@@ -1409,6 +1409,7 @@
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.184.0-beta-03
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.184.2
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.185.21
+- pkg:nuget/ConrabOpto.Api.Client.Types@6.185.22
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.185.6
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.185.8
 - pkg:nuget/ConrabOpto.Api.Client.Types@6.186.0
