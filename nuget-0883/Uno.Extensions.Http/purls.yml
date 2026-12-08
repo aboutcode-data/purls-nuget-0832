@@ -736,5 +736,6 @@
 - pkg:nuget/Uno.Extensions.Http@8.0.0-dev.97
 - pkg:nuget/Uno.Extensions.Http@8.0.0-dev.98
 - pkg:nuget/Uno.Extensions.Http@8.0.1
+- pkg:nuget/Uno.Extensions.Http@8.1.0-dev.110
 - pkg:nuget/Uno.Extensions.Http@8.1.0-dev.12
 - pkg:nuget/Uno.Extensions.Http@8.1.0-dev.82
