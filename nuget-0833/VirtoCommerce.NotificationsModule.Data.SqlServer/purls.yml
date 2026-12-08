@@ -8,6 +8,7 @@
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.1021.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.1022.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.1025.0
+- pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.1026.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.213.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.213.0-alpha.303
 - pkg:nuget/VirtoCommerce.NotificationsModule.Data.SqlServer@3.214.0
