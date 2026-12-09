@@ -150,5 +150,8 @@
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.2%2B1
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.20%2B9
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.23%2B1
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.25%2B1
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.26%2B1
+- pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.27%2B12
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.5%2B1
 - pkg:nuget/Siemens.AspNet.MinimalApi.Sdk.Contracts@7.8.8%2B6
