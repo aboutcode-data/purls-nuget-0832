@@ -4308,13 +4308,18 @@
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-SNAPSHOT.42.sha.393089f4
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-SNAPSHOT.44.sha.52fc9525
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-cicheckoutheadcommit.28.sha.a628a372
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-cilintprpullrequest.50.sha.934ac2d2
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-featauthz.148.sha.d1e58cd4
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-featlocalstoragestripes.26.sha.28142c59
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-fixagentcachefilesystem.27.sha.ac1cb310
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-fixauthinitpositionids.9.sha.b144e950
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-jgmemoryqueue.62.sha.4674bb8e
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-jgmemorywatchers.57.sha.181b5960
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgsharpvoltaz4d0sb.19.sha.55c274c0
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgsharpvoltaz4d0sb.22.sha.7fb7b69b
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-jgstandalonecore.66.sha.73492166
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-jgstoiccurieyzm1wa.15.sha.93984d56
+- pkg:nuget/ArmoniK.Core.Base@0.41.6-jgsweetgoodall6q48v6.54.sha.c604c117
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovategithubactions.26.sha.9d18f7c2
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovategithubactions.9.sha.71ed5a19
 - pkg:nuget/ArmoniK.Core.Base@0.41.6-renovatenugetarmonikapi.9.sha.82ec7d9f
@@ -4350,6 +4355,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featpostgresqltracing.36.sha.16d16548
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-jgreplaceminios3mock.22.sha.2839f3ce
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-jgreplaceminios3mock.22.sha.57daa461
+- pkg:nuget/ArmoniK.Core.Base@0.42.0-jgstandalone.72.sha.204edb7a
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-refactorrenamepostgresqladapto.22.sha.2310e6ae
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-refactorrenamepostgresqladapto.24.sha.806adc2d
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-refactorrenamepostgresqladapto.25.sha.de12a1cd
