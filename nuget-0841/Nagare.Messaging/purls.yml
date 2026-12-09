@@ -6,6 +6,7 @@
 - pkg:nuget/Nagare.Messaging@0.20.0
 - pkg:nuget/Nagare.Messaging@0.23.0
 - pkg:nuget/Nagare.Messaging@0.23.1
+- pkg:nuget/Nagare.Messaging@0.28.0
 - pkg:nuget/Nagare.Messaging@0.6.1
 - pkg:nuget/Nagare.Messaging@0.6.2
 - pkg:nuget/Nagare.Messaging@0.6.7
