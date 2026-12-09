@@ -3,3 +3,5 @@
 - pkg:nuget/JorgeCostaMacia.Bus@4.5.0
 - pkg:nuget/JorgeCostaMacia.Bus@4.5.1
 - pkg:nuget/JorgeCostaMacia.Bus@4.6.1
+- pkg:nuget/JorgeCostaMacia.Bus@5.1.1
+- pkg:nuget/JorgeCostaMacia.Bus@5.1.2-dev.16
