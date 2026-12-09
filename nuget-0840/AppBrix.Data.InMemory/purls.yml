@@ -56,5 +56,6 @@
 - pkg:nuget/AppBrix.Data.InMemory@0.7.0
 - pkg:nuget/AppBrix.Data.InMemory@0.70.0
 - pkg:nuget/AppBrix.Data.InMemory@0.76.0
+- pkg:nuget/AppBrix.Data.InMemory@0.77.0
 - pkg:nuget/AppBrix.Data.InMemory@0.8.0
 - pkg:nuget/AppBrix.Data.InMemory@0.9.0
