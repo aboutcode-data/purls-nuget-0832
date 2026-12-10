@@ -4,6 +4,8 @@
 - pkg:nuget/NE.Standard.UI.Desktop@2.14.0
 - pkg:nuget/NE.Standard.UI.Desktop@2.15.2
 - pkg:nuget/NE.Standard.UI.Desktop@2.16.0
+- pkg:nuget/NE.Standard.UI.Desktop@2.17.3
+- pkg:nuget/NE.Standard.UI.Desktop@2.18.0
 - pkg:nuget/NE.Standard.UI.Desktop@2.8.1-preview.1
 - pkg:nuget/NE.Standard.UI.Desktop@2.8.2-preview.1
 - pkg:nuget/NE.Standard.UI.Desktop@2.9.0-preview.1
