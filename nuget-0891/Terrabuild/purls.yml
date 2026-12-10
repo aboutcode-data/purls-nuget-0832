@@ -252,6 +252,7 @@
 - pkg:nuget/Terrabuild@0.210.0
 - pkg:nuget/Terrabuild@0.211.0
 - pkg:nuget/Terrabuild@0.211.1
+- pkg:nuget/Terrabuild@0.211.5
 - pkg:nuget/Terrabuild@0.22.0
 - pkg:nuget/Terrabuild@0.23.0
 - pkg:nuget/Terrabuild@0.24.0
