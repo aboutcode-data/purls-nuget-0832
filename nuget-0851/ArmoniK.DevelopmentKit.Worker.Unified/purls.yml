@@ -1699,6 +1699,8 @@
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.10-01992g4caeee4c.2.sha.4caeee4c
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.10-01992g8b1e0fb3.2.sha.8b1e0fb3
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.10-01992g8cd8a0f9.2.sha.8cd8a0f9
+- pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.10-01994g249e9a8d.4.sha.249e9a8d
+- pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.10-01994g6ef0c6d9.4.sha.6ef0c6d9
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.2-01912g04ecccd0.2.sha.04ecccd0
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.2-01912g309d80c1.2.sha.309d80c1
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.Unified@0.19.2-01912g3b27d75a.2.sha.3b27d75a
