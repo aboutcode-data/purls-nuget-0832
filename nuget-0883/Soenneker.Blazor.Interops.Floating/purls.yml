@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@11.0.206
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@11.0.207
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@11.0.209
+- pkg:nuget/Soenneker.Blazor.Interops.Floating@11.0.218
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@4.0.105
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@4.0.108
 - pkg:nuget/Soenneker.Blazor.Interops.Floating@4.0.109
