@@ -13,6 +13,7 @@
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.141
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.142
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.15
+- pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.150
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.16
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.17
 - pkg:nuget/YS.Knife.Export.Impl.ClosedXml@0.0.18
