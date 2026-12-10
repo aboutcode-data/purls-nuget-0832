@@ -37,6 +37,9 @@
 - pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.673
 - pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.676
 - pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.679
+- pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.682
+- pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.685
+- pkg:nuget/Soenneker.Flywheel.Dashboard@11.0.687
 - pkg:nuget/Soenneker.Flywheel.Dashboard@4.0.17
 - pkg:nuget/Soenneker.Flywheel.Dashboard@4.0.26
 - pkg:nuget/Soenneker.Flywheel.Dashboard@4.0.27
