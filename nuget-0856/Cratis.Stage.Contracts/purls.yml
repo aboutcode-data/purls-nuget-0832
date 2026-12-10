@@ -76,4 +76,6 @@
 - pkg:nuget/Cratis.Stage.Contracts@6.10.1
 - pkg:nuget/Cratis.Stage.Contracts@6.2.7
 - pkg:nuget/Cratis.Stage.Contracts@6.21.0
+- pkg:nuget/Cratis.Stage.Contracts@6.29.1
+- pkg:nuget/Cratis.Stage.Contracts@6.30.0
 - pkg:nuget/Cratis.Stage.Contracts@6.8.0
