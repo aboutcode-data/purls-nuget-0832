@@ -165,5 +165,6 @@
 - pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.23%2B1
 - pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.25%2B1
 - pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.26%2B1
+- pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.30%2B20
 - pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.5%2B1
 - pkg:nuget/Siemens.AspNet.MsTest.Sdk@7.8.8%2B6
