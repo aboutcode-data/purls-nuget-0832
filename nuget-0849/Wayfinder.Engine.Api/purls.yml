@@ -2,6 +2,7 @@
 - pkg:nuget/Wayfinder.Engine.Api@0.18.0
 - pkg:nuget/Wayfinder.Engine.Api@0.30.0
 - pkg:nuget/Wayfinder.Engine.Api@0.31.2
+- pkg:nuget/Wayfinder.Engine.Api@0.31.4
 - pkg:nuget/Wayfinder.Engine.Api@0.4.5
 - pkg:nuget/Wayfinder.Engine.Api@0.7.2
 - pkg:nuget/Wayfinder.Engine.Api@0.7.6
