@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.121
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.124
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.132
+- pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.145
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.81
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.87
 - pkg:nuget/Soenneker.Granola.OpenApiClientUtil@11.0.88
