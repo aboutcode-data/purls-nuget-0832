@@ -87,3 +87,6 @@
 - pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.248.3098-main
 - pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.249.3107-main
 - pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.249.3113-main
+- pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.250.3126-main
+- pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.250.3127-main
+- pkg:nuget/Credfeto.Database.Migrations.Source.Generation@1.2.250.3137-main
