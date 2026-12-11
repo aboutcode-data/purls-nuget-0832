@@ -1224,3 +1224,4 @@
 - pkg:nuget/AWSSDK.CloudHSMV2@4.0.3.4
 - pkg:nuget/AWSSDK.CloudHSMV2@4.1.1
 - pkg:nuget/AWSSDK.CloudHSMV2@4.1.1.2
+- pkg:nuget/AWSSDK.CloudHSMV2@4.1.1.3
