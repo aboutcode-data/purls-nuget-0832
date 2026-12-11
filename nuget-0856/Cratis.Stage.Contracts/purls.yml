@@ -80,4 +80,8 @@
 - pkg:nuget/Cratis.Stage.Contracts@6.30.0
 - pkg:nuget/Cratis.Stage.Contracts@6.33.3
 - pkg:nuget/Cratis.Stage.Contracts@6.33.6
+- pkg:nuget/Cratis.Stage.Contracts@6.38.0
+- pkg:nuget/Cratis.Stage.Contracts@6.38.1
+- pkg:nuget/Cratis.Stage.Contracts@6.38.4
+- pkg:nuget/Cratis.Stage.Contracts@6.42.0
 - pkg:nuget/Cratis.Stage.Contracts@6.8.0
