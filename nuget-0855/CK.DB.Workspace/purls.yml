@@ -33,6 +33,7 @@
 - pkg:nuget/CK.DB.Workspace@14.1.1
 - pkg:nuget/CK.DB.Workspace@15.0.0
 - pkg:nuget/CK.DB.Workspace@15.2.1
+- pkg:nuget/CK.DB.Workspace@17.0.0
 - pkg:nuget/CK.DB.Workspace@2.0.0
 - pkg:nuget/CK.DB.Workspace@3.0.0
 - pkg:nuget/CK.DB.Workspace@4.0.0
