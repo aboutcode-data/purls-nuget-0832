@@ -43,5 +43,9 @@
 - pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.2.5
 - pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.0
 - pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.10
+- pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.11
 - pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.12
 - pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.13
+- pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.14
+- pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.8
+- pkg:nuget/Microsoft.AspNetCore.Mvc.Core@2.3.9
