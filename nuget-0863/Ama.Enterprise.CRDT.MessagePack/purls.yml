@@ -37,3 +37,6 @@
 - pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261202-ci1942
 - pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261202-ci1955
 - pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261203-ci1509
+- pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261209-ci1954
+- pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261210-ci1953
+- pkg:nuget/Ama.Enterprise.CRDT.MessagePack@0.2.261210-ci2002
