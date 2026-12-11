@@ -2,6 +2,7 @@
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@10.4.105
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@11.1.107
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@11.2.108
+- pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@11.4.110
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@2.4.31
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@5.0.48
 - pkg:nuget/Alvecta.Foundation.Infrastructure.EF.Testing@5.0.49
