@@ -52,6 +52,7 @@
 - pkg:nuget/CK.DB.Actor.ActorEMail@28.0.0
 - pkg:nuget/CK.DB.Actor.ActorEMail@28.1.1
 - pkg:nuget/CK.DB.Actor.ActorEMail@29.0.0
+- pkg:nuget/CK.DB.Actor.ActorEMail@30.0.0
 - pkg:nuget/CK.DB.Actor.ActorEMail@5.1.0
 - pkg:nuget/CK.DB.Actor.ActorEMail@5.2.0
 - pkg:nuget/CK.DB.Actor.ActorEMail@6.0.0

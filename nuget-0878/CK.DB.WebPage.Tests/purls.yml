@@ -20,3 +20,4 @@
 - pkg:nuget/CK.DB.WebPage.Tests@0.8.0
 - pkg:nuget/CK.DB.WebPage.Tests@0.9.0
 - pkg:nuget/CK.DB.WebPage.Tests@1.0.0
+- pkg:nuget/CK.DB.WebPage.Tests@2.0.0
