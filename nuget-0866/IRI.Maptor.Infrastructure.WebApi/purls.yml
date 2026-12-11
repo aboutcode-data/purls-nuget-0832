@@ -1,1 +1,3 @@
 - pkg:nuget/IRI.Maptor.Infrastructure.WebApi@4.0.1
+- pkg:nuget/IRI.Maptor.Infrastructure.WebApi@4.0.2
+- pkg:nuget/IRI.Maptor.Infrastructure.WebApi@4.0.2-alpha
