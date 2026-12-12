@@ -43,6 +43,7 @@
 - pkg:nuget/Pulumi.Databricks@1.120.0-alpha.1793685352
 - pkg:nuget/Pulumi.Databricks@1.120.0-alpha.1794549086
 - pkg:nuget/Pulumi.Databricks@1.120.0-alpha.1796795649
+- pkg:nuget/Pulumi.Databricks@1.120.0-alpha.1797003049
 - pkg:nuget/Pulumi.Databricks@1.13.0
 - pkg:nuget/Pulumi.Databricks@1.13.0-alpha.1683783504%2B0f73b414
 - pkg:nuget/Pulumi.Databricks@1.13.0-alpha.1683919853%2Beeb55ccc
