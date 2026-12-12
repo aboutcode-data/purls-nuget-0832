@@ -16,6 +16,9 @@
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@14.6.1
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@14.6.2
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@15.0.0
+- pkg:nuget/BccCode.Privacy.EntityFrameworkCore@15.3.1
+- pkg:nuget/BccCode.Privacy.EntityFrameworkCore@15.3.2
+- pkg:nuget/BccCode.Privacy.EntityFrameworkCore@15.4.0
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@5.0.1
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@6.0.0
 - pkg:nuget/BccCode.Privacy.EntityFrameworkCore@6.0.1
