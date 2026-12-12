@@ -23,6 +23,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.24
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.29
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.30
+- pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.36
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.5
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.1007.6
 - pkg:nuget/VirtoCommerce.Platform.Hangfire@3.101.0-alpha.12190
