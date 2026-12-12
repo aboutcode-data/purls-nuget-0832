@@ -28,5 +28,6 @@
 - pkg:nuget/Metalama.Extensions.Validation@2026.1.6-preview
 - pkg:nuget/Metalama.Extensions.Validation@2026.1.7-preview
 - pkg:nuget/Metalama.Extensions.Validation@2026.1.8-preview
+- pkg:nuget/Metalama.Extensions.Validation@2027.0.13-rc
 - pkg:nuget/Metalama.Extensions.Validation@2027.0.2-preview
 - pkg:nuget/Metalama.Extensions.Validation@2027.0.4-preview
