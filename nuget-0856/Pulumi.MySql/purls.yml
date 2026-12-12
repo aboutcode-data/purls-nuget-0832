@@ -510,3 +510,4 @@
 - pkg:nuget/Pulumi.MySql@3.4.0-alpha.1795675162
 - pkg:nuget/Pulumi.MySql@3.4.0-alpha.1796265406
 - pkg:nuget/Pulumi.MySql@3.4.0-alpha.1796712031
+- pkg:nuget/Pulumi.MySql@3.4.0-alpha.1797002955
