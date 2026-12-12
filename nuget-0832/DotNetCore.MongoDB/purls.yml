@@ -343,6 +343,8 @@
 - pkg:nuget/DotNetCore.MongoDB@20.23.0
 - pkg:nuget/DotNetCore.MongoDB@20.26.0
 - pkg:nuget/DotNetCore.MongoDB@20.27.0
+- pkg:nuget/DotNetCore.MongoDB@21.0.0
+- pkg:nuget/DotNetCore.MongoDB@21.1.0
 - pkg:nuget/DotNetCore.MongoDB@3.0.0
 - pkg:nuget/DotNetCore.MongoDB@5.0.0
 - pkg:nuget/DotNetCore.MongoDB@5.2.0
