@@ -1,4 +1,5 @@
 - pkg:nuget/ManagedCode.Orleans.Identity.Server@10.0.3
+- pkg:nuget/ManagedCode.Orleans.Identity.Server@10.4.8
 - pkg:nuget/ManagedCode.Orleans.Identity.Server@7.0.0
 - pkg:nuget/ManagedCode.Orleans.Identity.Server@7.0.1
 - pkg:nuget/ManagedCode.Orleans.Identity.Server@7.0.2
