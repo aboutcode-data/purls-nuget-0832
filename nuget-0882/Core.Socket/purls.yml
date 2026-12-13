@@ -87,4 +87,5 @@
 - pkg:nuget/Core.Socket@5.9.0
 - pkg:nuget/Core.Socket@5.9.1
 - pkg:nuget/Core.Socket@6.11.10
+- pkg:nuget/Core.Socket@6.12.12
 - pkg:nuget/Core.Socket@6.12.8
