@@ -5,7 +5,10 @@
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.51
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.55
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.60
+- pkg:nuget/tryAGI.Pinecone@0.0.0-dev.68
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.7
+- pkg:nuget/tryAGI.Pinecone@0.0.0-dev.72
+- pkg:nuget/tryAGI.Pinecone@0.0.0-dev.73
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.8
 - pkg:nuget/tryAGI.Pinecone@0.0.0-dev.9
 - pkg:nuget/tryAGI.Pinecone@0.1.0

@@ -1,1 +1,2 @@
 - pkg:nuget/Wolfgang.AuditTrail.Abstractions@0.2.0
+- pkg:nuget/Wolfgang.AuditTrail.Abstractions@0.5.0
