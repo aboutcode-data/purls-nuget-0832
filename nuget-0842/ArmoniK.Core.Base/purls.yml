@@ -4368,6 +4368,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovateaneoconsultingarmonikd.24.sha.ff60a4fa
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovatedocker.22.sha.341a3dac
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovatedocker.24.sha.202d42df
+- pkg:nuget/ArmoniK.Core.Base@0.42.0-renovategithubactions.112.sha.2760633e
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovategithubactions.22.sha.a38f4943
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovategithubactions.22.sha.ec7a53ab
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-renovategithubactions.22.sha.fc01815f
