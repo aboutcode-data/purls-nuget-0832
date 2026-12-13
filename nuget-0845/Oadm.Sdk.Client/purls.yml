@@ -3,3 +3,4 @@
 - pkg:nuget/Oadm.Sdk.Client@4.10.1
 - pkg:nuget/Oadm.Sdk.Client@4.7.1
 - pkg:nuget/Oadm.Sdk.Client@5.2.0
+- pkg:nuget/Oadm.Sdk.Client@5.5.2
