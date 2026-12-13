@@ -39,6 +39,10 @@
 - pkg:nuget/Soenneker.Librarian.Redis@11.0.336
 - pkg:nuget/Soenneker.Librarian.Redis@11.0.340
 - pkg:nuget/Soenneker.Librarian.Redis@11.0.345
+- pkg:nuget/Soenneker.Librarian.Redis@11.0.364
+- pkg:nuget/Soenneker.Librarian.Redis@11.0.365
+- pkg:nuget/Soenneker.Librarian.Redis@11.0.370
+- pkg:nuget/Soenneker.Librarian.Redis@11.0.371
 - pkg:nuget/Soenneker.Librarian.Redis@4.0.100
 - pkg:nuget/Soenneker.Librarian.Redis@4.0.108
 - pkg:nuget/Soenneker.Librarian.Redis@4.0.2
