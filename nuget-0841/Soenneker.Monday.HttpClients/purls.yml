@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Monday.HttpClients@11.0.167
 - pkg:nuget/Soenneker.Monday.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Monday.HttpClients@11.0.174
+- pkg:nuget/Soenneker.Monday.HttpClients@11.0.178
 - pkg:nuget/Soenneker.Monday.HttpClients@4.0.110
 - pkg:nuget/Soenneker.Monday.HttpClients@4.0.111
 - pkg:nuget/Soenneker.Monday.HttpClients@4.0.16
