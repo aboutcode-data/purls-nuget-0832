@@ -13,3 +13,4 @@
 - pkg:nuget/Mateu.AspNetCore@3.0.0-beta.58
 - pkg:nuget/Mateu.AspNetCore@3.0.0-beta.8
 - pkg:nuget/Mateu.AspNetCore@3.0.11
+- pkg:nuget/Mateu.AspNetCore@3.0.25
