@@ -142,3 +142,4 @@
 - pkg:nuget/Microsoft.TeamFoundation.PublishTestResults@20.278.1-preview
 - pkg:nuget/Microsoft.TeamFoundation.PublishTestResults@20.282.1-preview
 - pkg:nuget/Microsoft.TeamFoundation.PublishTestResults@20.283.0-preview
+- pkg:nuget/Microsoft.TeamFoundation.PublishTestResults@20.283.2-preview
