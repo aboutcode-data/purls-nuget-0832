@@ -7,3 +7,5 @@
 - pkg:nuget/Net.Agora.Signaling.iOS@2.2.6.3-beta.29.50
 - pkg:nuget/Net.Agora.Signaling.iOS@2.2.6.4
 - pkg:nuget/Net.Agora.Signaling.iOS@2.2.6.4-beta.31.54
+- pkg:nuget/Net.Agora.Signaling.iOS@2.2.6.4-beta.35.63
+- pkg:nuget/Net.Agora.Signaling.iOS@2.3.1.1-beta.39.66
