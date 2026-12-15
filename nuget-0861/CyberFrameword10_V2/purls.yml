@@ -144,6 +144,9 @@
 - pkg:nuget/CyberFrameword10_V2@25.0.1
 - pkg:nuget/CyberFrameword10_V2@25.2.3
 - pkg:nuget/CyberFrameword10_V2@25.3.0
+- pkg:nuget/CyberFrameword10_V2@25.4.7
+- pkg:nuget/CyberFrameword10_V2@25.4.9
+- pkg:nuget/CyberFrameword10_V2@25.5.4
 - pkg:nuget/CyberFrameword10_V2@3.0.0
 - pkg:nuget/CyberFrameword10_V2@3.0.1
 - pkg:nuget/CyberFrameword10_V2@3.0.10
