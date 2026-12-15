@@ -176,8 +176,10 @@
 - pkg:nuget/XDCommons.Excel@2512.1012.5
 - pkg:nuget/XDCommons.Excel@2512.1012.6
 - pkg:nuget/XDCommons.Excel@2512.1012.9
+- pkg:nuget/XDCommons.Excel@2512.1113.11
 - pkg:nuget/XDCommons.Excel@2512.1113.7
 - pkg:nuget/XDCommons.Excel@2512.1113.9
+- pkg:nuget/XDCommons.Excel@2512.1214.10
 - pkg:nuget/XDCommons.Excel@2512.1214.3
 - pkg:nuget/XDCommons.Excel@2512.1214.8
 - pkg:nuget/XDCommons.Excel@2512.202.7
@@ -250,3 +252,4 @@
 - pkg:nuget/XDCommons.Excel@2610.103.2
 - pkg:nuget/XDCommons.Excel@2610.104.0
 - pkg:nuget/XDCommons.Excel@2610.2.3
+- pkg:nuget/XDCommons.Excel@2612.0.0
