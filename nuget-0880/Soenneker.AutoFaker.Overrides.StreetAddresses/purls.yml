@@ -6,6 +6,12 @@
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.357
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.374
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.386
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.391
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.392
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.393
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.398
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.400
+- pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@11.0.401
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@3.0.1
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@3.0.10
 - pkg:nuget/Soenneker.AutoFaker.Overrides.StreetAddresses@3.0.11
