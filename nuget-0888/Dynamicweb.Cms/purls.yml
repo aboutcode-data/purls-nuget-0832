@@ -195,6 +195,7 @@
 - pkg:nuget/Dynamicweb.Cms@10.28.0-PreRelease
 - pkg:nuget/Dynamicweb.Cms@10.28.8
 - pkg:nuget/Dynamicweb.Cms@10.29.10
+- pkg:nuget/Dynamicweb.Cms@10.29.17
 - pkg:nuget/Dynamicweb.Cms@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.Cms@10.3.0
 - pkg:nuget/Dynamicweb.Cms@10.3.1
