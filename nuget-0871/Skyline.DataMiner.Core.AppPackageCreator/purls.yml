@@ -99,3 +99,5 @@
 - pkg:nuget/Skyline.DataMiner.Core.AppPackageCreator@4.4.0-intelligence.1
 - pkg:nuget/Skyline.DataMiner.Core.AppPackageCreator@4.4.0-intelligence.2
 - pkg:nuget/Skyline.DataMiner.Core.AppPackageCreator@4.5.0
+- pkg:nuget/Skyline.DataMiner.Core.AppPackageCreator@5.0.0
+- pkg:nuget/Skyline.DataMiner.Core.AppPackageCreator@5.0.1
