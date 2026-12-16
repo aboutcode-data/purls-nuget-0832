@@ -71,6 +71,7 @@
 - pkg:nuget/DataC.CoreApi@10.0.3
 - pkg:nuget/DataC.CoreApi@10.0.4.11
 - pkg:nuget/DataC.CoreApi@10.0.4.12
+- pkg:nuget/DataC.CoreApi@10.0.4.15
 - pkg:nuget/DataC.CoreApi@10.0.4.2
 - pkg:nuget/DataC.CoreApi@10.0.4.3
 - pkg:nuget/DataC.CoreApi@10.0.4.5
