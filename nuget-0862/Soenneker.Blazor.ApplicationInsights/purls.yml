@@ -103,6 +103,9 @@
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2026
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2027
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2039
+- pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2051
+- pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2056
+- pkg:nuget/Soenneker.Blazor.ApplicationInsights@11.0.2060
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@2.0.1
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@2.0.2
 - pkg:nuget/Soenneker.Blazor.ApplicationInsights@2.0.3
