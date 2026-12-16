@@ -59,6 +59,7 @@
 - pkg:nuget/BlazorSAS@10.0.10
 - pkg:nuget/BlazorSAS@10.0.13
 - pkg:nuget/BlazorSAS@10.0.3
+- pkg:nuget/BlazorSAS@11.0.0
 - pkg:nuget/BlazorSAS@9.0.0
 - pkg:nuget/BlazorSAS@9.0.1
 - pkg:nuget/BlazorSAS@9.0.13
