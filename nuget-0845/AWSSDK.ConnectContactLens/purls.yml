@@ -886,4 +886,5 @@
 - pkg:nuget/AWSSDK.ConnectContactLens@4.0.3
 - pkg:nuget/AWSSDK.ConnectContactLens@4.0.3.4
 - pkg:nuget/AWSSDK.ConnectContactLens@4.1.0
+- pkg:nuget/AWSSDK.ConnectContactLens@4.1.100
 - pkg:nuget/AWSSDK.ConnectContactLens@4.1.2.1
