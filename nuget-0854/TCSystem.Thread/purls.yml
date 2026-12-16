@@ -36,3 +36,4 @@
 - pkg:nuget/TCSystem.Thread@5.0.0-ci.202507031812
 - pkg:nuget/TCSystem.Thread@5.0.0-ci.202507031826
 - pkg:nuget/TCSystem.Thread@5.0.0-ci.202603102118
+- pkg:nuget/TCSystem.Thread@5.0.0-ci.202612142158
