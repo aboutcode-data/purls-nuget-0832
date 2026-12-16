@@ -108,6 +108,7 @@
 - pkg:nuget/pythonarm64@3.15.0-rc3
 - pkg:nuget/pythonarm64@3.15.3
 - pkg:nuget/pythonarm64@3.16.0-a1
+- pkg:nuget/pythonarm64@3.16.0-a3
 - pkg:nuget/pythonarm64@3.9.10
 - pkg:nuget/pythonarm64@3.9.11
 - pkg:nuget/pythonarm64@3.9.7
