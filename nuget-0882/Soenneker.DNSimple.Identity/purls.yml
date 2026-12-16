@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.DNSimple.Identity@11.0.689
 - pkg:nuget/Soenneker.DNSimple.Identity@11.0.690
 - pkg:nuget/Soenneker.DNSimple.Identity@11.0.691
+- pkg:nuget/Soenneker.DNSimple.Identity@11.0.697
+- pkg:nuget/Soenneker.DNSimple.Identity@11.0.698
 - pkg:nuget/Soenneker.DNSimple.Identity@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Identity@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Identity@3.0.100
