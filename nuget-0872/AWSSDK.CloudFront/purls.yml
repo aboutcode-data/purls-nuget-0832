@@ -1364,3 +1364,4 @@
 - pkg:nuget/AWSSDK.CloudFront@4.0.5.3
 - pkg:nuget/AWSSDK.CloudFront@4.0.6
 - pkg:nuget/AWSSDK.CloudFront@4.0.7
+- pkg:nuget/AWSSDK.CloudFront@4.1.100
