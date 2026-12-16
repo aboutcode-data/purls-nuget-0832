@@ -76,6 +76,7 @@
 - pkg:nuget/Squidex.ClientLibrary@21.5.0
 - pkg:nuget/Squidex.ClientLibrary@21.7.0
 - pkg:nuget/Squidex.ClientLibrary@21.8.0
+- pkg:nuget/Squidex.ClientLibrary@22.8.0
 - pkg:nuget/Squidex.ClientLibrary@3.0.0
 - pkg:nuget/Squidex.ClientLibrary@3.0.0-beta1
 - pkg:nuget/Squidex.ClientLibrary@3.1.0
