@@ -4335,6 +4335,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featauthz.223.sha.f83e12ea
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featauthz.226.sha.4915c0cb
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featauthz.262.sha.b5b80f83
+- pkg:nuget/ArmoniK.Core.Base@0.42.0-featauthz.271.sha.7fd1659c
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featbroker.129.sha.b1af87ce
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featbroker.55.sha.f411772e
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-featbroker.56.sha.1ee5e0d5
