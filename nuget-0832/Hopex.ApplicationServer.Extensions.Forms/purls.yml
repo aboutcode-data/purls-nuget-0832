@@ -1256,6 +1256,7 @@
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.24.76.1
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.24.76.2
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.24.77.4
+- pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.25.78.9
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.25.79.2
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.26.0.197
 - pkg:nuget/Hopex.ApplicationServer.Extensions.Forms@62.26.80.1
