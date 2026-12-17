@@ -130,3 +130,4 @@
 - pkg:nuget/Microsoft.tvOS.Templates.Msi.x64@26.5.9001
 - pkg:nuget/Microsoft.tvOS.Templates.Msi.x64@26.5.9002
 - pkg:nuget/Microsoft.tvOS.Templates.Msi.x64@27.2.10000
+- pkg:nuget/Microsoft.tvOS.Templates.Msi.x64@27.3.11109
