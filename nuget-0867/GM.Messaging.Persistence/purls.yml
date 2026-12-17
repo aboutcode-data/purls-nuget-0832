@@ -1,3 +1,4 @@
 - pkg:nuget/GM.Messaging.Persistence@2.0.0
 - pkg:nuget/GM.Messaging.Persistence@4.1.0
 - pkg:nuget/GM.Messaging.Persistence@4.8.0
+- pkg:nuget/GM.Messaging.Persistence@6.0.0
