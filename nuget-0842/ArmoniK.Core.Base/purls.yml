@@ -4390,6 +4390,13 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-testpostgresqlwatchers.27.sha.a472d240
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-testpostgresqlwatchers.28.sha.ac1d5041
 - pkg:nuget/ArmoniK.Core.Base@0.42.0-testpostgresqlwatchers.29.sha.7337f003
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-fixagentresultsession.170.sha.9777287a
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-fixchecksessionexists.170.sha.42bdc6b5
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-fixtaskprioritycheck.170.sha.f0cc6cdb
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-jgstandalonewindowsci.4.sha.32c06e4e
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorlistingtargets.170.sha.e7b440b4
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-refactortermpredicate.170.sha.83c59bb6
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorxfcctextparser.170.sha.e172d28e
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.124.sha.147c0dcc
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.39.sha.50705731
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.95.sha.bf103d8d
