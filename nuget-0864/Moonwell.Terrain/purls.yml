@@ -20,3 +20,5 @@
 - pkg:nuget/Moonwell.Terrain@0.47.0
 - pkg:nuget/Moonwell.Terrain@0.6.0
 - pkg:nuget/Moonwell.Terrain@0.61.0
+- pkg:nuget/Moonwell.Terrain@0.63.1
+- pkg:nuget/Moonwell.Terrain@0.64.0
