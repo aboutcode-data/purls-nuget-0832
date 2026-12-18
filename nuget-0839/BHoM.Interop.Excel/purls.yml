@@ -1,3 +1,4 @@
+- pkg:nuget/BHoM.Interop.Excel@10.0.0-beta.0
 - pkg:nuget/BHoM.Interop.Excel@6.2.3-alpha
 - pkg:nuget/BHoM.Interop.Excel@6.2.4-alpha
 - pkg:nuget/BHoM.Interop.Excel@6.2.4.1-alpha
