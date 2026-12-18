@@ -17,3 +17,5 @@
 - pkg:nuget/DevExpress.ExpressApp.Core.All@26.1.6
 - pkg:nuget/DevExpress.ExpressApp.Core.All@26.1.6-pre-26277
 - pkg:nuget/DevExpress.ExpressApp.Core.All@26.1.6-pre-26304
+- pkg:nuget/DevExpress.ExpressApp.Core.All@26.2.2-beta
+- pkg:nuget/DevExpress.ExpressApp.Core.All@26.2.3
