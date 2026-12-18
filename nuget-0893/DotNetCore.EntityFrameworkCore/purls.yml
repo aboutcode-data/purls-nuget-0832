@@ -346,6 +346,7 @@
 - pkg:nuget/DotNetCore.EntityFrameworkCore@20.27.0
 - pkg:nuget/DotNetCore.EntityFrameworkCore@21.0.0
 - pkg:nuget/DotNetCore.EntityFrameworkCore@21.1.0
+- pkg:nuget/DotNetCore.EntityFrameworkCore@22.0.0
 - pkg:nuget/DotNetCore.EntityFrameworkCore@3.0.0
 - pkg:nuget/DotNetCore.EntityFrameworkCore@5.0.0
 - pkg:nuget/DotNetCore.EntityFrameworkCore@5.2.0
