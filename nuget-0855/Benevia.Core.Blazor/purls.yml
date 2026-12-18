@@ -128,6 +128,9 @@
 - pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.895
 - pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.898
 - pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.905
+- pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.911
+- pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.912
+- pkg:nuget/Benevia.Core.Blazor@0.10.5-ci.914
 - pkg:nuget/Benevia.Core.Blazor@0.8.3
 - pkg:nuget/Benevia.Core.Blazor@0.8.3-ci.17
 - pkg:nuget/Benevia.Core.Blazor@0.8.3-ci.20
