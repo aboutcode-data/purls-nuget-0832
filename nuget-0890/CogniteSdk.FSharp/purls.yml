@@ -78,6 +78,7 @@
 - pkg:nuget/CogniteSdk.FSharp@5.1.0
 - pkg:nuget/CogniteSdk.FSharp@5.11.0
 - pkg:nuget/CogniteSdk.FSharp@5.14.0
+- pkg:nuget/CogniteSdk.FSharp@5.15.3
 - pkg:nuget/CogniteSdk.FSharp@5.2.0
 - pkg:nuget/CogniteSdk.FSharp@5.2.1
 - pkg:nuget/CogniteSdk.FSharp@5.2.2
