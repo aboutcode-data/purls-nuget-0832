@@ -107,5 +107,6 @@
 - pkg:nuget/CheckoutSDK.Extensions.Microsoft@5.3.0
 - pkg:nuget/CheckoutSDK.Extensions.Microsoft@5.4.0
 - pkg:nuget/CheckoutSDK.Extensions.Microsoft@5.7.0
+- pkg:nuget/CheckoutSDK.Extensions.Microsoft@6.11.0
 - pkg:nuget/CheckoutSDK.Extensions.Microsoft@6.7.0
 - pkg:nuget/CheckoutSDK.Extensions.Microsoft@6.9.0
