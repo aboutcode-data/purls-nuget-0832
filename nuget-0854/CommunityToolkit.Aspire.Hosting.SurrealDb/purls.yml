@@ -13,6 +13,8 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@17.0.0-beta.1052
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@17.0.0-beta.1075
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@17.0.0-beta.1090
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@17.0.1-beta.1140
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@17.0.1-beta.1222
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@9.7.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@9.7.0-beta.335
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SurrealDb@9.7.0-beta.336
