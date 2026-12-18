@@ -25,3 +25,4 @@
 - pkg:nuget/Webority.Support.AspNetCore@0.81.0
 - pkg:nuget/Webority.Support.AspNetCore@0.84.0
 - pkg:nuget/Webority.Support.AspNetCore@0.91.0
+- pkg:nuget/Webority.Support.AspNetCore@0.95.2
