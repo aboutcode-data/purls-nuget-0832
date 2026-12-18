@@ -1005,3 +1005,4 @@
 - pkg:nuget/AWSSDK.IoTSiteWise@4.0.4.32
 - pkg:nuget/AWSSDK.IoTSiteWise@4.0.5.1
 - pkg:nuget/AWSSDK.IoTSiteWise@4.1.1.1
+- pkg:nuget/AWSSDK.IoTSiteWise@4.1.100.1
