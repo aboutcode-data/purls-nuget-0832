@@ -35,6 +35,8 @@
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.136
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.144
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.145
+- pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.148
+- pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.151
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.16
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.17
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.linux-x64@5.2.23
