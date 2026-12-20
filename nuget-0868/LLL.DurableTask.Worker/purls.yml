@@ -35,3 +35,4 @@
 - pkg:nuget/LLL.DurableTask.Worker@1.2.0
 - pkg:nuget/LLL.DurableTask.Worker@1.3.0
 - pkg:nuget/LLL.DurableTask.Worker@1.4.0
+- pkg:nuget/LLL.DurableTask.Worker@1.7.0-alpha
