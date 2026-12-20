@@ -7,3 +7,4 @@
 - pkg:nuget/Intent.Modules.Angular@5.0.0-beta.0
 - pkg:nuget/Intent.Modules.Angular@5.0.0-beta.2
 - pkg:nuget/Intent.Modules.Angular@5.1.1
+- pkg:nuget/Intent.Modules.Angular@6.0.0
