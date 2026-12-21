@@ -224,6 +224,7 @@
 - pkg:nuget/FSharp.Formatting@21.0.0-beta-003
 - pkg:nuget/FSharp.Formatting@21.0.0-beta-004
 - pkg:nuget/FSharp.Formatting@21.0.0-beta-005
+- pkg:nuget/FSharp.Formatting@23.0.0-alpha.10
 - pkg:nuget/FSharp.Formatting@3.0.0-beta01
 - pkg:nuget/FSharp.Formatting@3.1.0
 - pkg:nuget/FSharp.Formatting@4.0.0
