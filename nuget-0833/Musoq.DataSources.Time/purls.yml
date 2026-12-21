@@ -39,4 +39,5 @@
 - pkg:nuget/Musoq.DataSources.Time@6.3.0
 - pkg:nuget/Musoq.DataSources.Time@8.0.13
 - pkg:nuget/Musoq.DataSources.Time@8.0.15
+- pkg:nuget/Musoq.DataSources.Time@8.0.16
 - pkg:nuget/Musoq.DataSources.Time@8.0.4-alpha.1
