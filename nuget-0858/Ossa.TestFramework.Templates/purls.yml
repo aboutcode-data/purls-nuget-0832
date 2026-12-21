@@ -132,3 +132,5 @@
 - pkg:nuget/Ossa.TestFramework.Templates@1.4.0
 - pkg:nuget/Ossa.TestFramework.Templates@1.5.0
 - pkg:nuget/Ossa.TestFramework.Templates@1.6.1
+- pkg:nuget/Ossa.TestFramework.Templates@1.8.0
+- pkg:nuget/Ossa.TestFramework.Templates@1.8.0-beta0001
