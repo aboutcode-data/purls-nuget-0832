@@ -197,6 +197,8 @@
 - pkg:nuget/Soenneker.Utils.MemoryStream@11.0.1633
 - pkg:nuget/Soenneker.Utils.MemoryStream@11.0.1634
 - pkg:nuget/Soenneker.Utils.MemoryStream@11.0.1635
+- pkg:nuget/Soenneker.Utils.MemoryStream@11.0.1681
+- pkg:nuget/Soenneker.Utils.MemoryStream@11.0.1682
 - pkg:nuget/Soenneker.Utils.MemoryStream@2.0.1
 - pkg:nuget/Soenneker.Utils.MemoryStream@2.0.193
 - pkg:nuget/Soenneker.Utils.MemoryStream@2.0.194
