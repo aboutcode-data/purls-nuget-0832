@@ -161,6 +161,7 @@
 - pkg:nuget/Umbraco.Forms.Web@18.1.0-rc
 - pkg:nuget/Umbraco.Forms.Web@18.2.1
 - pkg:nuget/Umbraco.Forms.Web@18.3.0-rc
+- pkg:nuget/Umbraco.Forms.Web@18.4.0
 - pkg:nuget/Umbraco.Forms.Web@9.0.0
 - pkg:nuget/Umbraco.Forms.Web@9.0.0-beta002
 - pkg:nuget/Umbraco.Forms.Web@9.0.0-beta003
