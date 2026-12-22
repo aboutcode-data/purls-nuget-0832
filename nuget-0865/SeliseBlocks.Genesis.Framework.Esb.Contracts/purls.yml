@@ -3,6 +3,7 @@
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@10.0.2.3
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@10.0.3.2
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@10.0.3.3
+- pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@10.0.3.4-rc1
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@6.0.0.1
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@6.0.0.10
 - pkg:nuget/SeliseBlocks.Genesis.Framework.Esb.Contracts@6.0.0.11
