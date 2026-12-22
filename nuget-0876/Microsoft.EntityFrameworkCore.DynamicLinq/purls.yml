@@ -61,6 +61,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@1.1.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@1.1.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@1.1.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@10.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.2.0
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.2.1
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.2.10
@@ -135,6 +136,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@2.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.2.0
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.2.1
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.2.10
@@ -209,6 +211,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@3.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.2.10
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.2.11
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.2.12
@@ -274,6 +277,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@5.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.0.0-preview.3.21201.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.0.0-preview.4.21253.1
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.2.11-preview.4.21253.1
@@ -335,6 +339,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@6.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@7.2.23
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@7.2.24
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@7.2.25
@@ -417,6 +422,7 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@8.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@8.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@8.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@8.8.2
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.4.9
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.5.0
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.5.1
@@ -434,3 +440,4 @@
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.6.6
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.6.7
 - pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.6.8
+- pkg:nuget/Microsoft.EntityFrameworkCore.DynamicLinq@9.8.2
