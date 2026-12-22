@@ -115,6 +115,7 @@
 - pkg:nuget/Serenity.Testing@10.14.0
 - pkg:nuget/Serenity.Testing@10.16.1
 - pkg:nuget/Serenity.Testing@10.17.0
+- pkg:nuget/Serenity.Testing@10.19.0
 - pkg:nuget/Serenity.Testing@10.8.0
 - pkg:nuget/Serenity.Testing@2.0.0
 - pkg:nuget/Serenity.Testing@2.0.1
