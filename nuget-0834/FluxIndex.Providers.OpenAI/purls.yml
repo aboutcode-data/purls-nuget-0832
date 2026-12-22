@@ -4,6 +4,7 @@
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.111.0
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.112.0
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.113.0
+- pkg:nuget/FluxIndex.Providers.OpenAI@0.114.0
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.13.1
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.13.19
 - pkg:nuget/FluxIndex.Providers.OpenAI@0.21.5
