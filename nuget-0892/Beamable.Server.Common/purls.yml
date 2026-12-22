@@ -623,6 +623,7 @@
 - pkg:nuget/Beamable.Server.Common@0.0.0-PREVIEW.NIGHTLY-202510010001
 - pkg:nuget/Beamable.Server.Common@0.0.0-PREVIEW.NIGHTLY-202607301355
 - pkg:nuget/Beamable.Server.Common@0.0.0-PREVIEW.NIGHTLY-202612171247
+- pkg:nuget/Beamable.Server.Common@0.0.0-PREVIEW.NIGHTLY-202612212039
 - pkg:nuget/Beamable.Server.Common@2.0.0
 - pkg:nuget/Beamable.Server.Common@2.0.0-PREVIEW.RC1
 - pkg:nuget/Beamable.Server.Common@2.0.0-PREVIEW.RC2
