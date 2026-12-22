@@ -9,3 +9,5 @@
 - pkg:nuget/Cratis.Showrunner.GuestList.Contracts@4.3.0
 - pkg:nuget/Cratis.Showrunner.GuestList.Contracts@4.7.0
 - pkg:nuget/Cratis.Showrunner.GuestList.Contracts@4.8.0
+- pkg:nuget/Cratis.Showrunner.GuestList.Contracts@5.4.0
+- pkg:nuget/Cratis.Showrunner.GuestList.Contracts@5.5.0
