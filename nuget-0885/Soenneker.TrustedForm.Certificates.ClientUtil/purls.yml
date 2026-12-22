@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@11.0.458
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@11.0.459
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@11.0.463
+- pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@11.0.476
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@3.0.1
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@3.0.10
 - pkg:nuget/Soenneker.TrustedForm.Certificates.ClientUtil@3.0.11
