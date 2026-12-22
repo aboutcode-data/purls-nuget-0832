@@ -25,6 +25,8 @@
 - pkg:nuget/Soenneker.MsTeams.Sender@11.0.1192
 - pkg:nuget/Soenneker.MsTeams.Sender@11.0.1195
 - pkg:nuget/Soenneker.MsTeams.Sender@11.0.1203
+- pkg:nuget/Soenneker.MsTeams.Sender@11.0.1208
+- pkg:nuget/Soenneker.MsTeams.Sender@11.0.1210
 - pkg:nuget/Soenneker.MsTeams.Sender@3.0.1
 - pkg:nuget/Soenneker.MsTeams.Sender@3.0.10
 - pkg:nuget/Soenneker.MsTeams.Sender@3.0.100
