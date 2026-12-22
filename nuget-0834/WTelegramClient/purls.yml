@@ -298,6 +298,9 @@
 - pkg:nuget/WTelegramClient@4.3.9
 - pkg:nuget/WTelegramClient@4.3.9-dev.1
 - pkg:nuget/WTelegramClient@4.3.9-dev.2
+- pkg:nuget/WTelegramClient@4.4.14
+- pkg:nuget/WTelegramClient@4.4.14-dev.1
+- pkg:nuget/WTelegramClient@4.4.14-dev.2
 - pkg:nuget/WTelegramClient@4.4.2
 - pkg:nuget/WTelegramClient@4.4.2-dev.1
 - pkg:nuget/WTelegramClient@4.4.2-dev.2
