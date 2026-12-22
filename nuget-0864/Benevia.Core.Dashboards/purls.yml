@@ -107,3 +107,6 @@
 - pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.914
 - pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.926
 - pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.930
+- pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.935
+- pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.940
+- pkg:nuget/Benevia.Core.Dashboards@0.10.5-ci.941
