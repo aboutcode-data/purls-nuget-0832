@@ -1,0 +1,4 @@
+- pkg:nuget/DotNetEfCore.Cli.EfCore11@1.0.12-preview
+- pkg:nuget/DotNetEfCore.Cli.EfCore11@1.0.16-preview
+- pkg:nuget/DotNetEfCore.Cli.EfCore11@1.0.18
+- pkg:nuget/DotNetEfCore.Cli.EfCore11@1.0.20
