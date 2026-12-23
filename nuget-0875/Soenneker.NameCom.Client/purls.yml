@@ -19,6 +19,8 @@
 - pkg:nuget/Soenneker.NameCom.Client@11.0.691
 - pkg:nuget/Soenneker.NameCom.Client@11.0.694
 - pkg:nuget/Soenneker.NameCom.Client@11.0.699
+- pkg:nuget/Soenneker.NameCom.Client@11.0.707
+- pkg:nuget/Soenneker.NameCom.Client@11.0.709
 - pkg:nuget/Soenneker.NameCom.Client@3.0.1
 - pkg:nuget/Soenneker.NameCom.Client@3.0.10
 - pkg:nuget/Soenneker.NameCom.Client@3.0.100
