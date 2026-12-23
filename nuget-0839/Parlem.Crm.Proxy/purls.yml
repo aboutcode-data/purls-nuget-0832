@@ -72,6 +72,7 @@
 - pkg:nuget/Parlem.Crm.Proxy@10.0.3
 - pkg:nuget/Parlem.Crm.Proxy@10.1.5-beta1
 - pkg:nuget/Parlem.Crm.Proxy@10.1.8-beta1
+- pkg:nuget/Parlem.Crm.Proxy@10.1.8-beta2
 - pkg:nuget/Parlem.Crm.Proxy@7.0.0
 - pkg:nuget/Parlem.Crm.Proxy@7.0.1
 - pkg:nuget/Parlem.Crm.Proxy@7.0.10
