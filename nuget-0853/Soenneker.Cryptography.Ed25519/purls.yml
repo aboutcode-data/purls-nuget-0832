@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Cryptography.Ed25519@11.0.187
 - pkg:nuget/Soenneker.Cryptography.Ed25519@11.0.194
 - pkg:nuget/Soenneker.Cryptography.Ed25519@11.0.199
+- pkg:nuget/Soenneker.Cryptography.Ed25519@11.0.203
 - pkg:nuget/Soenneker.Cryptography.Ed25519@3.0.1
 - pkg:nuget/Soenneker.Cryptography.Ed25519@3.0.10
 - pkg:nuget/Soenneker.Cryptography.Ed25519@3.0.11
