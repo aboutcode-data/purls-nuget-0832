@@ -1295,6 +1295,7 @@
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.24.3076-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.24.3085-aot-native-aot
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.24.3120-prohibit-deprec
+- pkg:nuget/FunFair.BuildCheck.Helpers@474.2.24.3133-aot-native-aot
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck.Helpers@474.2.4.2034-main
