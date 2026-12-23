@@ -63,6 +63,7 @@
 - pkg:nuget/OCI.DotNetSDK.Nosql@15.2.0
 - pkg:nuget/OCI.DotNetSDK.Nosql@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Nosql@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Nosql@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Nosql@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Nosql@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Nosql@17.1.0

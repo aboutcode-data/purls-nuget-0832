@@ -49,6 +49,7 @@
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@144.1.0
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@60.1.0
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@61.0.0
 - pkg:nuget/OCI.DotNetSDK.Accessgovernancecp@62.0.0
