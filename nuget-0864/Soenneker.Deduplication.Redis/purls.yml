@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Deduplication.Redis@11.0.214
 - pkg:nuget/Soenneker.Deduplication.Redis@11.0.218
 - pkg:nuget/Soenneker.Deduplication.Redis@11.0.226
+- pkg:nuget/Soenneker.Deduplication.Redis@11.0.236
 - pkg:nuget/Soenneker.Deduplication.Redis@4.0.110
 - pkg:nuget/Soenneker.Deduplication.Redis@4.0.112
 - pkg:nuget/Soenneker.Deduplication.Redis@4.0.114
