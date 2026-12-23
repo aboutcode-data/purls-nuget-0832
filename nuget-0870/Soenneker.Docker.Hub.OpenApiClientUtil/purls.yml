@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@11.0.177
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@11.0.178
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@11.0.181
+- pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@11.0.185
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@4.0.102
 - pkg:nuget/Soenneker.Docker.Hub.OpenApiClientUtil@4.0.20
