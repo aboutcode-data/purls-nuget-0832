@@ -353,3 +353,4 @@
 - pkg:nuget/Syncfusion.PivotTable.WinForms@35.1.46
 - pkg:nuget/Syncfusion.PivotTable.WinForms@35.2.12
 - pkg:nuget/Syncfusion.PivotTable.WinForms@35.2.15
+- pkg:nuget/Syncfusion.PivotTable.WinForms@36.1.30
