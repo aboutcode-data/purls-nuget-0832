@@ -612,6 +612,7 @@
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.37.1
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.38.4
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.39.13
+- pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.39.14
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.39.5
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.39.6
 - pkg:nuget/Be.Vlaanderen.Basisregisters.RoadRegistry.BackOffice.Api@5.4.5
