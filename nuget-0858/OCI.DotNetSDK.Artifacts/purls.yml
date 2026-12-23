@@ -51,6 +51,7 @@
 - pkg:nuget/OCI.DotNetSDK.Artifacts@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Artifacts@15.2.0
 - pkg:nuget/OCI.DotNetSDK.Artifacts@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Artifacts@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Artifacts@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Artifacts@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Artifacts@17.1.0
