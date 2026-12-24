@@ -25,6 +25,8 @@
 - pkg:nuget/WinUI.TableView@0.0.923-dev
 - pkg:nuget/WinUI.TableView@0.0.933-dev
 - pkg:nuget/WinUI.TableView@0.0.954-dev
+- pkg:nuget/WinUI.TableView@0.0.968-dev
+- pkg:nuget/WinUI.TableView@0.0.969-dev
 - pkg:nuget/WinUI.TableView@1.0.0
 - pkg:nuget/WinUI.TableView@1.0.0-preview1
 - pkg:nuget/WinUI.TableView@1.0.0-preview2
