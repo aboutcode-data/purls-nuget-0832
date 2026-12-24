@@ -122,6 +122,7 @@
 - pkg:nuget/PdfPig@0.1.17-alpha-202610150035-3452b
 - pkg:nuget/PdfPig@0.1.17-alpha-202610270036-c94f1
 - pkg:nuget/PdfPig@0.1.17-alpha-202611292238-b740a
+- pkg:nuget/PdfPig@0.1.17-alpha-202612240023-292cc
 - pkg:nuget/PdfPig@0.1.2
 - pkg:nuget/PdfPig@0.1.2-alpha001
 - pkg:nuget/PdfPig@0.1.2-alpha002
