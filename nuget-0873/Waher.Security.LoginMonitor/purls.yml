@@ -19,3 +19,4 @@
 - pkg:nuget/Waher.Security.LoginMonitor@2.2.0
 - pkg:nuget/Waher.Security.LoginMonitor@2.2.1
 - pkg:nuget/Waher.Security.LoginMonitor@2.2.2
+- pkg:nuget/Waher.Security.LoginMonitor@2.3.1
