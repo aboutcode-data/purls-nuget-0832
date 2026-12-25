@@ -14,6 +14,7 @@
 - pkg:nuget/Devart.Data.MySql.EFCore@10.3.268.7
 - pkg:nuget/Devart.Data.MySql.EFCore@10.3.268.8
 - pkg:nuget/Devart.Data.MySql.EFCore@10.3.268.9
+- pkg:nuget/Devart.Data.MySql.EFCore@10.4.277
 - pkg:nuget/Devart.Data.MySql.EFCore@8.10.1013
 - pkg:nuget/Devart.Data.MySql.EFCore@8.10.1031
 - pkg:nuget/Devart.Data.MySql.EFCore@8.10.1061
