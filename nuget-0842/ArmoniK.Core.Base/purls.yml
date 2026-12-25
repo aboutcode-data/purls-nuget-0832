@@ -4394,6 +4394,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-fixchecksessionexists.170.sha.42bdc6b5
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-fixtaskprioritycheck.170.sha.f0cc6cdb
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-jgstandalonewindowsci.4.sha.32c06e4e
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorconditionast.200.sha.b2df6c02
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorlistingtargets.170.sha.e7b440b4
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactortermpredicate.170.sha.83c59bb6
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorxfcctextparser.170.sha.e172d28e
