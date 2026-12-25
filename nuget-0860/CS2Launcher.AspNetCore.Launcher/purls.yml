@@ -15,6 +15,7 @@
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.134
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.14
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.15
+- pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.150
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.16
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.17
 - pkg:nuget/CS2Launcher.AspNetCore.Launcher@1.0.0-rc.0.19
