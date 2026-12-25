@@ -1,5 +1,6 @@
 - pkg:nuget/HagiCode.Libs.Imaging@0.11.1
 - pkg:nuget/HagiCode.Libs.Imaging@0.12.2-dev.228.1
+- pkg:nuget/HagiCode.Libs.Imaging@0.17.2-dev.248.1
 - pkg:nuget/HagiCode.Libs.Imaging@0.4.1-dev.130.1
 - pkg:nuget/HagiCode.Libs.Imaging@0.4.1-dev.135.1
 - pkg:nuget/HagiCode.Libs.Imaging@0.5.1-dev.139.1
