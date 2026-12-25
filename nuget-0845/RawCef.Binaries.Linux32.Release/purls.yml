@@ -32,4 +32,5 @@
 - pkg:nuget/RawCef.Binaries.Linux32.Release@1000.0.0-cef.101.0.18.ci.50051148215
 - pkg:nuget/RawCef.Binaries.Linux32.Release@1000.0.0-cef.101.0.18.ci.50481707207
 - pkg:nuget/RawCef.Binaries.Linux32.Release@1000.0.0-cef.101.0.18.ci.51069184426
+- pkg:nuget/RawCef.Binaries.Linux32.Release@1000.0.0-cef.101.0.18.ci.51592042528
 - pkg:nuget/RawCef.Binaries.Linux32.Release@101.0.18
