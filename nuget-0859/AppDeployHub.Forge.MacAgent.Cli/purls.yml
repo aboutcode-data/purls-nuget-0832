@@ -30,4 +30,5 @@
 - pkg:nuget/AppDeployHub.Forge.MacAgent.Cli@2.9.0
 - pkg:nuget/AppDeployHub.Forge.MacAgent.Cli@2.9.16
 - pkg:nuget/AppDeployHub.Forge.MacAgent.Cli@2.9.17
+- pkg:nuget/AppDeployHub.Forge.MacAgent.Cli@2.9.22
 - pkg:nuget/AppDeployHub.Forge.MacAgent.Cli@2.9.7
