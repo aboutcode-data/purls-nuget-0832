@@ -4398,6 +4398,7 @@
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorlistingtargets.170.sha.e7b440b4
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactortermpredicate.170.sha.83c59bb6
 - pkg:nuget/ArmoniK.Core.Base@0.42.1-refactorxfcctextparser.170.sha.e172d28e
+- pkg:nuget/ArmoniK.Core.Base@0.42.1-renovategithubactions.200.sha.61b6627c
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.124.sha.147c0dcc
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.39.sha.50705731
 - pkg:nuget/ArmoniK.Core.Base@1.0.0-featauthz.95.sha.bf103d8d
