@@ -30,3 +30,5 @@
 - pkg:nuget/Hexalith.Memories.Redis@3.0.3
 - pkg:nuget/Hexalith.Memories.Redis@3.0.9
 - pkg:nuget/Hexalith.Memories.Redis@4.2.0
+- pkg:nuget/Hexalith.Memories.Redis@4.5.0
+- pkg:nuget/Hexalith.Memories.Redis@4.6.0
