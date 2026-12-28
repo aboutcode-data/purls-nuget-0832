@@ -84,6 +84,7 @@
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.450
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.469
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.492
+- pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.494
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.5
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.56
 - pkg:nuget/Altemiq.DotNet.CodingStandard@1.0.6
