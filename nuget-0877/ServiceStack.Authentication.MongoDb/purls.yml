@@ -1,5 +1,6 @@
 - pkg:nuget/ServiceStack.Authentication.MongoDb@10.0.0
 - pkg:nuget/ServiceStack.Authentication.MongoDb@10.2.0
+- pkg:nuget/ServiceStack.Authentication.MongoDb@10.6.0
 - pkg:nuget/ServiceStack.Authentication.MongoDb@5.10.0
 - pkg:nuget/ServiceStack.Authentication.MongoDb@5.10.2
 - pkg:nuget/ServiceStack.Authentication.MongoDb@5.10.4
