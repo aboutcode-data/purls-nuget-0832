@@ -7,3 +7,4 @@
 - pkg:nuget/Biwen.EFCore.UseRowNumberForPaging@2.3.1
 - pkg:nuget/Biwen.EFCore.UseRowNumberForPaging@2.3.2
 - pkg:nuget/Biwen.EFCore.UseRowNumberForPaging@2.3.3
+- pkg:nuget/Biwen.EFCore.UseRowNumberForPaging@2.5.0
