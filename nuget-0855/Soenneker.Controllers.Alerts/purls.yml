@@ -1,4 +1,6 @@
 - pkg:nuget/Soenneker.Controllers.Alerts@11.0.1006
+- pkg:nuget/Soenneker.Controllers.Alerts@11.0.1011
+- pkg:nuget/Soenneker.Controllers.Alerts@11.0.1014
 - pkg:nuget/Soenneker.Controllers.Alerts@11.0.866
 - pkg:nuget/Soenneker.Controllers.Alerts@11.0.875
 - pkg:nuget/Soenneker.Controllers.Alerts@11.0.877
