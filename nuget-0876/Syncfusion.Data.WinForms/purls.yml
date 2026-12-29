@@ -359,3 +359,4 @@
 - pkg:nuget/Syncfusion.Data.WinForms@35.2.12
 - pkg:nuget/Syncfusion.Data.WinForms@35.2.15
 - pkg:nuget/Syncfusion.Data.WinForms@36.1.28
+- pkg:nuget/Syncfusion.Data.WinForms@36.1.32
