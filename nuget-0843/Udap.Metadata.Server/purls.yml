@@ -246,3 +246,4 @@
 - pkg:nuget/Udap.Metadata.Server@0.9.20
 - pkg:nuget/Udap.Metadata.Server@0.9.21
 - pkg:nuget/Udap.Metadata.Server@0.9.4
+- pkg:nuget/Udap.Metadata.Server@0.9.48
