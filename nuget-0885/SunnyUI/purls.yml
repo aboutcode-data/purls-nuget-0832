@@ -25,6 +25,7 @@
 - pkg:nuget/SunnyUI@3.1.7
 - pkg:nuget/SunnyUI@3.1.8
 - pkg:nuget/SunnyUI@3.1.9
+- pkg:nuget/SunnyUI@3.10.0
 - pkg:nuget/SunnyUI@3.2.0
 - pkg:nuget/SunnyUI@3.2.1
 - pkg:nuget/SunnyUI@3.2.2
