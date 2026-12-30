@@ -223,3 +223,5 @@
 - pkg:nuget/Spectre.Console.Json@0.57.3-alpha.0.79
 - pkg:nuget/Spectre.Console.Json@0.57.3-alpha.0.8
 - pkg:nuget/Spectre.Console.Json@0.57.3-alpha.0.80
+- pkg:nuget/Spectre.Console.Json@0.57.3-alpha.0.85
+- pkg:nuget/Spectre.Console.Json@0.58.0
