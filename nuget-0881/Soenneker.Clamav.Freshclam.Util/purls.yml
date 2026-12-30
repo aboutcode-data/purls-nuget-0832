@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.197
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.200
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.202
+- pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.209
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.91
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.96
 - pkg:nuget/Soenneker.Clamav.Freshclam.Util@11.0.97
