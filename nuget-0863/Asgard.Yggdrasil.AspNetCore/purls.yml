@@ -8,3 +8,4 @@
 - pkg:nuget/Asgard.Yggdrasil.AspNetCore@5.0.2
 - pkg:nuget/Asgard.Yggdrasil.AspNetCore@7.1.0
 - pkg:nuget/Asgard.Yggdrasil.AspNetCore@8.0.0
+- pkg:nuget/Asgard.Yggdrasil.AspNetCore@9.0.1
