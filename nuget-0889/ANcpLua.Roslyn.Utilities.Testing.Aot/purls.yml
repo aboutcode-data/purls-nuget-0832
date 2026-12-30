@@ -16,3 +16,4 @@
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Aot@3.0.1
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Aot@5.0.0-preview.1
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Aot@5.2.10
+- pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Aot@6.0.42

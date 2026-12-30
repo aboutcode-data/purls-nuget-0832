@@ -1,2 +1,3 @@
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Bunit@3.0.1
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Bunit@5.2.10
+- pkg:nuget/ANcpLua.Roslyn.Utilities.Testing.Bunit@6.0.42
