@@ -92,3 +92,4 @@
 - pkg:nuget/Rougamo.Fody@5.0.1
 - pkg:nuget/Rougamo.Fody@5.0.1-preview-1750248426
 - pkg:nuget/Rougamo.Fody@5.0.2
+- pkg:nuget/Rougamo.Fody@5.1.0-preview-1798566205
