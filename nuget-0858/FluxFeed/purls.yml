@@ -14,3 +14,6 @@
 - pkg:nuget/FluxFeed@0.49.0
 - pkg:nuget/FluxFeed@0.50.3
 - pkg:nuget/FluxFeed@0.6.1
+- pkg:nuget/FluxFeed@0.62.1
+- pkg:nuget/FluxFeed@0.63.0
+- pkg:nuget/FluxFeed@0.64.0
