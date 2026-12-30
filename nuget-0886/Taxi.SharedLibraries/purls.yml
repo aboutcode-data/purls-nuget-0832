@@ -416,4 +416,5 @@
 - pkg:nuget/Taxi.SharedLibraries@0.7.92
 - pkg:nuget/Taxi.SharedLibraries@0.8.10
 - pkg:nuget/Taxi.SharedLibraries@0.8.28
+- pkg:nuget/Taxi.SharedLibraries@0.8.30
 - pkg:nuget/Taxi.SharedLibraries@0.8.4
