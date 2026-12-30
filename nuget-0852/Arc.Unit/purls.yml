@@ -55,6 +55,7 @@
 - pkg:nuget/Arc.Unit@0.5.3
 - pkg:nuget/Arc.Unit@0.5.4
 - pkg:nuget/Arc.Unit@0.5.5
+- pkg:nuget/Arc.Unit@0.51.0
 - pkg:nuget/Arc.Unit@0.6.0
 - pkg:nuget/Arc.Unit@0.6.1
 - pkg:nuget/Arc.Unit@0.7.0
