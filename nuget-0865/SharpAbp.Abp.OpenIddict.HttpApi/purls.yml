@@ -133,3 +133,4 @@
 - pkg:nuget/SharpAbp.Abp.OpenIddict.HttpApi@4.7.5
 - pkg:nuget/SharpAbp.Abp.OpenIddict.HttpApi@4.8.0
 - pkg:nuget/SharpAbp.Abp.OpenIddict.HttpApi@6.0.1
+- pkg:nuget/SharpAbp.Abp.OpenIddict.HttpApi@6.2.0
