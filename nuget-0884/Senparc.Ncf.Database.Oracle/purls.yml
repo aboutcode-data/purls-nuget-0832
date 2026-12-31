@@ -48,3 +48,4 @@
 - pkg:nuget/Senparc.Ncf.Database.Oracle@0.9.8.4-preview1
 - pkg:nuget/Senparc.Ncf.Database.Oracle@0.9.8.5-preview1
 - pkg:nuget/Senparc.Ncf.Database.Oracle@0.9.8.7-preview1
+- pkg:nuget/Senparc.Ncf.Database.Oracle@1.0.2-preview.3
