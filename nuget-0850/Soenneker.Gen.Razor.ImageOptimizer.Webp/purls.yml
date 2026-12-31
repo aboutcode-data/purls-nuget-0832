@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@11.0.295
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@11.0.296
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@11.0.298
+- pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@11.0.299
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@4.0.1
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@4.0.16
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Webp@4.0.32
