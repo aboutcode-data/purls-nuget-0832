@@ -1180,6 +1180,7 @@
 - pkg:nuget/Credfeto.Package.Update@1.10.220.3055-main
 - pkg:nuget/Credfeto.Package.Update@1.10.220.3084-main
 - pkg:nuget/Credfeto.Package.Update@1.10.220.3088-main
+- pkg:nuget/Credfeto.Package.Update@1.10.220.3090-main
 - pkg:nuget/Credfeto.Package.Update@1.10.23.38-main
 - pkg:nuget/Credfeto.Package.Update@1.10.23.39-main
 - pkg:nuget/Credfeto.Package.Update@1.10.23.40-main
