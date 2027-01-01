@@ -36,3 +36,4 @@
 - pkg:nuget/ktsu.PreciseNumber@2.6.10
 - pkg:nuget/ktsu.PreciseNumber@2.6.11
 - pkg:nuget/ktsu.PreciseNumber@2.6.4
+- pkg:nuget/ktsu.PreciseNumber@2.7.0
