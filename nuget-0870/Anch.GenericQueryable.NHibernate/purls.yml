@@ -11,3 +11,4 @@
 - pkg:nuget/Anch.GenericQueryable.NHibernate@3.7.5
 - pkg:nuget/Anch.GenericQueryable.NHibernate@3.8.5
 - pkg:nuget/Anch.GenericQueryable.NHibernate@3.8.9
+- pkg:nuget/Anch.GenericQueryable.NHibernate@4.1.0
