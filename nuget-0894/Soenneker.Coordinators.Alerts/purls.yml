@@ -31,6 +31,7 @@
 - pkg:nuget/Soenneker.Coordinators.Alerts@11.0.1210
 - pkg:nuget/Soenneker.Coordinators.Alerts@11.0.1217
 - pkg:nuget/Soenneker.Coordinators.Alerts@11.0.1222
+- pkg:nuget/Soenneker.Coordinators.Alerts@11.0.1227
 - pkg:nuget/Soenneker.Coordinators.Alerts@3.0.1
 - pkg:nuget/Soenneker.Coordinators.Alerts@3.0.10
 - pkg:nuget/Soenneker.Coordinators.Alerts@3.0.100
