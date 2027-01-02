@@ -7,3 +7,5 @@
 - pkg:nuget/PowerTraces@4.4.2
 - pkg:nuget/PowerTraces@4.5.1
 - pkg:nuget/PowerTraces@4.6.1
+- pkg:nuget/PowerTraces@4.7.0
+- pkg:nuget/PowerTraces@4.8.0
