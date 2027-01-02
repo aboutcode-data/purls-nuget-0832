@@ -8,3 +8,5 @@
 - pkg:nuget/ProGPU.Compute@0.1.0-preview.61
 - pkg:nuget/ProGPU.Compute@0.1.0-preview.67
 - pkg:nuget/ProGPU.Compute@0.1.0-preview.71
+- pkg:nuget/ProGPU.Compute@0.1.0-preview.76
+- pkg:nuget/ProGPU.Compute@0.1.0-preview.79
