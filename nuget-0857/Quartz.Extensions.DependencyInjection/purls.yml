@@ -42,6 +42,7 @@
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.1.1
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.10.0
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.10.2
+- pkg:nuget/Quartz.Extensions.DependencyInjection@4.11.0
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.2.0
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.3.0
 - pkg:nuget/Quartz.Extensions.DependencyInjection@4.5.0
