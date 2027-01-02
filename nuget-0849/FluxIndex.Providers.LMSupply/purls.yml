@@ -6,6 +6,8 @@
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.113.0
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.116.0
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.117.1
+- pkg:nuget/FluxIndex.Providers.LMSupply@0.121.0
+- pkg:nuget/FluxIndex.Providers.LMSupply@0.122.0
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.13.1
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.13.19
 - pkg:nuget/FluxIndex.Providers.LMSupply@0.21.5
