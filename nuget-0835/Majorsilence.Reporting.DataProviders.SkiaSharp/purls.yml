@@ -4,6 +4,7 @@
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@27.0.0-alpha.16
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@27.0.0-alpha.17
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@27.0.0-alpha.2
+- pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@27.0.0-alpha.25
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@27.0.0-alpha.3
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@5.0.10
 - pkg:nuget/Majorsilence.Reporting.DataProviders.SkiaSharp@5.0.11
